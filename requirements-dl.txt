@@ -2,6 +2,8 @@
 #   pip install -r requirements-dl.txt
 # torch is heavy and dl/ is an opt-in experiment — kept separate so importing the
 # rest of the repo never pulls it in. CPU wheels are fine (the model is ~55k
-# params, no GPU). scikit-learn supplies the ROC/PR-AUC metrics in dl/evaluate.py.
+# params, no GPU). scikit-learn supplies the ROC/PR-AUC metrics in dl/evaluate.py;
+# pandas backs the fleet-scoring frame in dl/score.py.
 torch>=2.2
 scikit-learn>=1.3
+pandas>=2.0
