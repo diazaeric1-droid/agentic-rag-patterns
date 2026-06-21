@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+.mypy_cache/
+
+# DL model weights — regenerate with `python -m dl.train`
+dl/artifacts/*.pt
+
+# Node / Next.js
+web/node_modules/
+web/.next/
+web/out/
+web/.vercel/
+
+# Env / secrets
+.env
+.env.*
+!.env.example
+!web/.env.example
+
+# OS
+.DS_Store
+Thumbs.db

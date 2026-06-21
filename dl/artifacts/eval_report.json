@@ -1,0 +1,13 @@
+{
+  "test_windows": 1875,
+  "anomalies": 337,
+  "autoencoder": {
+    "roc_auc": 1.0,
+    "pr_auc": 1.0
+  },
+  "robust_z_baseline": {
+    "roc_auc": 0.5545,
+    "pr_auc": 0.1859
+  },
+  "pr_auc_lift": 0.8141
+}

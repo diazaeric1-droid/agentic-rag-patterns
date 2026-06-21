@@ -1,0 +1,25 @@
+well_id,start_date,end_date,note,true_cause
+well_001,2026-05-12,2026-05-12,"sand production, choked back",wellbore
+well_002,2026-04-15,2026-04-16,"well down, see foreman",artificial_lift
+well_003,2026-05-25,2026-05-29,"well down, see foreman",artificial_lift
+well_004,2026-04-07,2026-04-09,"pump off, low fillage, tuning the POC",artificial_lift
+well_006,2026-03-13,2026-03-13,"compressor down, no gas takeaway off the pad",surface_facility
+well_009,2026-03-27,2026-03-30,"gas plant down, midstream curtailment",gathering_thirdparty
+well_011,2026-03-19,2026-03-20,"heater treater tripped on high level, emulsion upset",surface_facility
+well_012,2026-03-22,2026-03-24,scale buildup restricting flow,wellbore
+well_013,2026-05-17,2026-05-22,"ESP tripped on underload, VSD fault F012, waiting on electrician",artificial_lift
+well_014,2026-03-14,2026-03-18,"downhole pump worn, no fluid over pump",artificial_lift
+well_015,2026-03-28,2026-04-02,"transformer failure, utility en route",power
+well_016,2026-04-18,2026-04-23,"pressure depletion, declining inflow",reservoir
+well_018,2026-03-15,2026-03-20,"compressor down, no gas takeaway off the pad",surface_facility
+well_020,2026-05-09,2026-05-10,"gas lift unstable, well heading, adjusting injection",artificial_lift
+well_023,2026-04-16,2026-04-22,"gas plant down, midstream curtailment",gathering_thirdparty
+well_024,2026-04-10,2026-04-10,"sand production, choked back",wellbore
+well_025,2026-04-08,2026-04-13,"downhole pump worn, no fluid over pump",artificial_lift
+well_029,2026-04-29,2026-05-02,"high line pressure from gathering, curtailed",gathering_thirdparty
+well_030,2026-04-28,2026-05-04,"high line pressure from gathering, curtailed",gathering_thirdparty
+well_031,2026-03-21,2026-03-23,"downhole pump worn, no fluid over pump",artificial_lift
+well_033,2026-04-11,2026-04-16,"pump off, low fillage, tuning the POC",artificial_lift
+well_035,2026-04-18,2026-04-22,"downhole pump worn, no fluid over pump",artificial_lift
+well_036,2026-04-25,2026-04-29,"pump off, low fillage, tuning the POC",artificial_lift
+well_040,2026-03-13,2026-03-14,"rod string parted, pulling unit scheduled Tuesday",artificial_lift

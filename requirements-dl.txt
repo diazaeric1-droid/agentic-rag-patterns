@@ -1,0 +1,7 @@
+# Optional deep-learning extras for the LSTM anomaly autoencoder (dl/).
+#   pip install -r requirements-dl.txt
+# torch is heavy and dl/ is an opt-in experiment — kept separate so importing the
+# rest of the repo never pulls it in. CPU wheels are fine (the model is ~55k
+# params, no GPU). scikit-learn supplies the ROC/PR-AUC metrics in dl/evaluate.py.
+torch>=2.2
+scikit-learn>=1.3
